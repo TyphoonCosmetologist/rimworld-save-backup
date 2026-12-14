@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://typhooncosmetologist.github.io/rimworld-save-backup/sitemap.xml
